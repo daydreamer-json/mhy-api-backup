@@ -1,5 +1,11 @@
 # miHoYo Game Package API Archive
 
+### THIS REPOSITORY IS DEPRECATED AND HAS BEEN DISCONTINUED.
+### As miHoYo/HoYoverse has fully transitioned to the "Sophon" (proto/chunk-based) format for manifests and packages across most of their games, this repository will no longer be maintained.
+My own busy schedule is also a contributing factor. I apologize for any inconvenience this may cause.
+
+---
+
 This repository fetches game package information from the API provided by miHoYo/HoYoverse and archives it in Git.  
 If you wish to refer to previous versions of the game package, please refer to the commit history.  
 If you want to see the raw JSON data returned by the API, see the `output` directory.
